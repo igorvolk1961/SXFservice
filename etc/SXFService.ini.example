@@ -1,0 +1,43 @@
+[listener]
+; host=127.0.0.1
+host=0.0.0.0
+port=5555
+minThreads=4
+maxThreads=4000
+cleanupInterval=60000
+readTimeout=60000
+; sslKeyFile=ssl/my.key
+; sslCertFile=ssl/my.cert
+maxRequestSize=16000
+maxMultiPartSize=10000000
+
+[docroot]
+path=docroot
+encoding=UTF-8
+maxAge=60000
+cacheTime=60000
+cacheSize=1000000
+maxCachedFileSize=65536
+
+[logging]
+fileName=/var/log/QtWebAppGis/SXFService.log
+minLevel=0
+bufferSize=0
+maxSize=1000000
+maxBackups=2
+timestampFormat=dd.MM.yyyy hh:mm:ss.zzz
+msgFormat={timestamp} {typeNr} {type} {thread} {msg}
+
+[service]
+nofile=8192
+gisLibraryDirPath=/usr/local/GISCore/lib
+layersServiceUrl=http://127.0.0.1:8080/siu-star/services/map/layers/sources
+siuAnswerTimeout=1000
+access_lifetime=300
+sxfinfo_lifetime=5
+hmap_lifetime=1800
+draw_tile_attempt_count=10
+draw_tile_attempt_timeout=100
+; ca_cert_path=
+; ssl_verify_peer=1
+; ssl_verify_host=1

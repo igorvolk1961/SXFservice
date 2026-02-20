@@ -1,0 +1,34 @@
+# Сборка
+bin/
+obj/
+moc/
+*.o
+*.obj
+Makefile
+.qmake.stash
+*.user
+*.pro.user
+
+# Qt
+*.autosave
+*.qmlc
+*.jsc
+
+# Логи и кэш
+logs/
+*.log
+
+# Локальный конфиг (не коммитить секреты)
+etc/SXFService.ini
+etc/ssl/*.key
+etc/ssl/*.cert
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*~
+
+# Прочее
+.DS_Store
+Thumbs.db
